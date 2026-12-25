@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 3.0,
-    "last_updated": "2026-03-24 16:03:00",
+    "version": 3.1,
+    "last_updated": "2026-12-25 18:24:00",
     "min_app_version": "0.3.1",
     "languages": [
       "italian",
@@ -15344,7 +15344,7 @@
               "german": "suchtest"
             },
             "lui/lei": {
-              "italian": "cerco",
+              "italian": "cercò",
               "english": "looked for",
               "german": "suchte"
             },
@@ -30331,7 +30331,7 @@
               "spanish": "estudiasteis"
             },
             "loro": {
-              "italian": "studiano",
+              "italian": "studiarono",
               "english": "studied",
               "german": "studierten",
               "spanish": "estudiaron"
@@ -30447,7 +30447,7 @@
               "spanish": "estudiarais"
             },
             "loro": {
-              "italian": "studiasse",
+              "italian": "studiassero",
               "english": "studied",
               "german": "studierten",
               "spanish": "estudiaran"
@@ -31725,19 +31725,19 @@
         "congiuntivo": {
           "presente": {
             "io": {
-              "italian": "odia",
+              "italian": "odi",
               "english": "hate",
               "german": "hasse",
               "spanish": "odie"
             },
             "tu": {
-              "italian": "odia",
+              "italian": "odi",
               "english": "hate",
               "german": "hasst",
               "spanish": "odies"
             },
             "lui/lei": {
-              "italian": "odia",
+              "italian": "odi",
               "english": "hate",
               "german": "hasst",
               "spanish": "odie"
@@ -31755,7 +31755,7 @@
               "spanish": "odiéis"
             },
             "loro": {
-              "italian": "odiano",
+              "italian": "odino",
               "english": "hate",
               "german": "hassen",
               "spanish": "odien"
@@ -35357,7 +35357,7 @@
               "spanish": "paré"
             },
             "tu": {
-              "italian": "fermaste",
+              "italian": "fermasti",
               "english": "stopped",
               "german": "hieltst an",
               "spanish": "paraste"
