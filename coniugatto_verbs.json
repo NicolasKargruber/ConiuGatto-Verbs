@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 3.1,
-    "last_updated": "2026-12-25 18:24:00",
+    "version": 3.2,
+    "last_updated": "2026-12-25 19:31:26",
     "min_app_version": "0.3.1",
     "languages": [
       "italian",
@@ -46708,6 +46708,3042 @@
         "english": "falling",
         "german": "fallend",
         "spanish": "cayendo"
+      }
+    },
+    {
+      "id": "insegnare",
+      "infinitive": {
+        "italian": "insegnare",
+        "english": "to teach",
+        "german": "unterrichten",
+        "spanish": "enseñar"
+      },
+      "regularity": "regular",
+      "irregularities": [],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "haben",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "insegno",
+              "english": "teach",
+              "german": "unterrichte",
+              "spanish": "enseño"
+            },
+            "tu": {
+              "italian": "insegni",
+              "english": "teach",
+              "german": "unterrichtest",
+              "spanish": "enseñas"
+            },
+            "lui/lei": {
+              "italian": "insegna",
+              "english": "teaches",
+              "german": "unterrichtet",
+              "spanish": "enseña"
+            },
+            "noi": {
+              "italian": "insegniamo",
+              "english": "teach",
+              "german": "unterrichten",
+              "spanish": "enseñamos"
+            },
+            "voi": {
+              "italian": "insegnate",
+              "english": "teach",
+              "german": "unterrichtet",
+              "spanish": "enseñáis"
+            },
+            "loro": {
+              "italian": "insegnano",
+              "english": "teach",
+              "german": "unterrichten",
+              "spanish": "enseñan"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "insegnavo",
+              "english": "used to teach",
+              "german": "unterrichtete",
+              "spanish": "enseñaba"
+            },
+            "tu": {
+              "italian": "insegnavi",
+              "english": "used to teach",
+              "german": "unterrichtetest",
+              "spanish": "enseñabas"
+            },
+            "lui/lei": {
+              "italian": "insegnava",
+              "english": "used to teach",
+              "german": "unterrichtete",
+              "spanish": "enseñaba"
+            },
+            "noi": {
+              "italian": "insegnavamo",
+              "english": "used to teach",
+              "german": "unterrichteten",
+              "spanish": "enseñábamos"
+            },
+            "voi": {
+              "italian": "insegnavate",
+              "english": "used to teach",
+              "german": "unterrichtetet",
+              "spanish": "enseñabais"
+            },
+            "loro": {
+              "italian": "insegnavano",
+              "english": "used to teach",
+              "german": "unterrichteten",
+              "spanish": "enseñaban"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "insegnai",
+              "english": "taught",
+              "german": "unterrichtete",
+              "spanish": "enseñé"
+            },
+            "tu": {
+              "italian": "insegnasti",
+              "english": "taught",
+              "german": "unterrichtetest",
+              "spanish": "enseñaste"
+            },
+            "lui/lei": {
+              "italian": "insegnò",
+              "english": "taught",
+              "german": "unterrichtete",
+              "spanish": "enseñó"
+            },
+            "noi": {
+              "italian": "insegnammo",
+              "english": "taught",
+              "german": "unterrichteten",
+              "spanish": "enseñamos"
+            },
+            "voi": {
+              "italian": "insegnaste",
+              "english": "taught",
+              "german": "unterrichtetet",
+              "spanish": "enseñasteis"
+            },
+            "loro": {
+              "italian": "insegnarono",
+              "english": "taught",
+              "german": "unterrichteten",
+              "spanish": "enseñaron"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "insegnerò",
+              "english": "will teach",
+              "german": "werde unterrichten",
+              "spanish": "enseñaré"
+            },
+            "tu": {
+              "italian": "insegnerai",
+              "english": "will teach",
+              "german": "wirst unterrichten",
+              "spanish": "enseñarás"
+            },
+            "lui/lei": {
+              "italian": "insegnerà",
+              "english": "will teach",
+              "german": "wird unterrichten",
+              "spanish": "enseñará"
+            },
+            "noi": {
+              "italian": "insegneremo",
+              "english": "will teach",
+              "german": "werden unterrichten",
+              "spanish": "enseñaremos"
+            },
+            "voi": {
+              "italian": "insegnerete",
+              "english": "will teach",
+              "german": "werdet unterrichten",
+              "spanish": "enseñaréis"
+            },
+            "loro": {
+              "italian": "insegneranno",
+              "english": "will teach",
+              "german": "werden unterrichten",
+              "spanish": "enseñarán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "insegni",
+              "english": "teach",
+              "german": "unterrichte",
+              "spanish": "enseñe"
+            },
+            "tu": {
+              "italian": "insegni",
+              "english": "teach",
+              "german": "unterrichtest",
+              "spanish": "enseñes"
+            },
+            "lui/lei": {
+              "italian": "insegni",
+              "english": "teach",
+              "german": "unterrichte",
+              "spanish": "enseñe"
+            },
+            "noi": {
+              "italian": "insegniamo",
+              "english": "teach",
+              "german": "unterrichten",
+              "spanish": "enseñemos"
+            },
+            "voi": {
+              "italian": "insegniate",
+              "english": "teach",
+              "german": "unterrichtet",
+              "spanish": "enseñéis"
+            },
+            "loro": {
+              "italian": "insegnino",
+              "english": "teach",
+              "german": "unterrichten",
+              "spanish": "enseñen"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "insegnassi",
+              "english": "taught",
+              "german": "unterrichtete",
+              "spanish": "enseñara"
+            },
+            "tu": {
+              "italian": "insegnassi",
+              "english": "taught",
+              "german": "unterrichtetest",
+              "spanish": "enseñaras"
+            },
+            "lui/lei": {
+              "italian": "insegnasse",
+              "english": "taught",
+              "german": "unterrichtete",
+              "spanish": "enseñara"
+            },
+            "noi": {
+              "italian": "insegnassimo",
+              "english": "taught",
+              "german": "unterrichteten",
+              "spanish": "enseñáramos"
+            },
+            "voi": {
+              "italian": "insegnaste",
+              "english": "taught",
+              "german": "unterrichtetet",
+              "spanish": "enseñarais"
+            },
+            "loro": {
+              "italian": "insegnassero",
+              "english": "taught",
+              "german": "unterrichteten",
+              "spanish": "enseñaran"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "insegnerei",
+              "english": "would teach",
+              "german": "würde unterrichten",
+              "spanish": "enseñaría"
+            },
+            "tu": {
+              "italian": "insegneresti",
+              "english": "would teach",
+              "german": "würdest unterrichten",
+              "spanish": "enseñarías"
+            },
+            "lui/lei": {
+              "italian": "insegnerebbe",
+              "english": "would teach",
+              "german": "würde unterrichten",
+              "spanish": "enseñaría"
+            },
+            "noi": {
+              "italian": "insegneremmo",
+              "english": "would teach",
+              "german": "würden unterrichten",
+              "spanish": "enseñaríamos"
+            },
+            "voi": {
+              "italian": "insegnereste",
+              "english": "would teach",
+              "german": "würdet unterrichten",
+              "spanish": "enseñaríais"
+            },
+            "loro": {
+              "italian": "insegnerebbero",
+              "english": "would teach",
+              "german": "würden unterrichten",
+              "spanish": "enseñarían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "insegna",
+              "english": "teach!",
+              "german": "unterrichte!",
+              "spanish": "¡enseña!"
+            },
+            "lui/lei": {
+              "italian": "insegni",
+              "english": "teach!",
+              "german": "unterrichten Sie!",
+              "spanish": "¡enseñe!"
+            },
+            "noi": {
+              "italian": "insegniamo",
+              "english": "let's teach!",
+              "german": "unterrichten wir!",
+              "spanish": "¡enseñemos!"
+            },
+            "voi": {
+              "italian": "insegnate",
+              "english": "teach!",
+              "german": "unterrichtet!",
+              "spanish": "¡enseñad!"
+            },
+            "loro": {
+              "italian": "insegnino",
+              "english": "teach!",
+              "german": "unterrichten sie!",
+              "spanish": "¡enseñen!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "insegnato",
+        "english": "taught",
+        "german": "unterrichtet",
+        "spanish": "enseñado"
+      },
+      "gerundio_presente": {
+        "italian": "insegnando",
+        "english": "teaching",
+        "german": "unterrichtend",
+        "spanish": "enseñando"
+      }
+    },
+    {
+      "id": "desiderare",
+      "infinitive": {
+        "italian": "desiderare",
+        "english": "to wish",
+        "german": "wünschen",
+        "spanish": "desear"
+      },
+      "regularity": "regular",
+      "irregularities": [],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "haben",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "desidero",
+              "english": "wish",
+              "german": "wünsche",
+              "spanish": "deseo"
+            },
+            "tu": {
+              "italian": "desideri",
+              "english": "wish",
+              "german": "wünschst",
+              "spanish": "deseas"
+            },
+            "lui/lei": {
+              "italian": "desidera",
+              "english": "wishes",
+              "german": "wünscht",
+              "spanish": "desea"
+            },
+            "noi": {
+              "italian": "desideriamo",
+              "english": "wish",
+              "german": "wünschen",
+              "spanish": "deseamos"
+            },
+            "voi": {
+              "italian": "desiderate",
+              "english": "wish",
+              "german": "wünscht",
+              "spanish": "deseáis"
+            },
+            "loro": {
+              "italian": "desiderano",
+              "english": "wish",
+              "german": "wünschen",
+              "spanish": "desean"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "desideravo",
+              "english": "used to wish",
+              "german": "wünschte",
+              "spanish": "deseaba"
+            },
+            "tu": {
+              "italian": "desideravi",
+              "english": "used to wish",
+              "german": "wünschtest",
+              "spanish": "deseabas"
+            },
+            "lui/lei": {
+              "italian": "desiderava",
+              "english": "used to wish",
+              "german": "wünschte",
+              "spanish": "deseaba"
+            },
+            "noi": {
+              "italian": "desideravamo",
+              "english": "used to wish",
+              "german": "wünschten",
+              "spanish": "deseábamos"
+            },
+            "voi": {
+              "italian": "desideravate",
+              "english": "used to wish",
+              "german": "wünschtet",
+              "spanish": "deseabais"
+            },
+            "loro": {
+              "italian": "desideravano",
+              "english": "used to wish",
+              "german": "wünschten",
+              "spanish": "deseaban"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "desiderai",
+              "english": "wished",
+              "german": "wünschte",
+              "spanish": "deseé"
+            },
+            "tu": {
+              "italian": "desiderasti",
+              "english": "wished",
+              "german": "wünschtest",
+              "spanish": "deseaste"
+            },
+            "lui/lei": {
+              "italian": "desiderò",
+              "english": "wished",
+              "german": "wünschte",
+              "spanish": "deseó"
+            },
+            "noi": {
+              "italian": "desiderammo",
+              "english": "wished",
+              "german": "wünschten",
+              "spanish": "deseamos"
+            },
+            "voi": {
+              "italian": "desideraste",
+              "english": "wished",
+              "german": "wünschtet",
+              "spanish": "deseasteis"
+            },
+            "loro": {
+              "italian": "desiderarono",
+              "english": "wished",
+              "german": "wünschten",
+              "spanish": "desearon"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "desidererò",
+              "english": "will wish",
+              "german": "werde wünschen",
+              "spanish": "desearé"
+            },
+            "tu": {
+              "italian": "desidererai",
+              "english": "will wish",
+              "german": "wirst wünschen",
+              "spanish": "desearás"
+            },
+            "lui/lei": {
+              "italian": "desidererà",
+              "english": "will wish",
+              "german": "wird wünschen",
+              "spanish": "deseará"
+            },
+            "noi": {
+              "italian": "desidereremo",
+              "english": "will wish",
+              "german": "werden wünschen",
+              "spanish": "desearemos"
+            },
+            "voi": {
+              "italian": "desidererete",
+              "english": "will wish",
+              "german": "werdet wünschen",
+              "spanish": "desearéis"
+            },
+            "loro": {
+              "italian": "desidereranno",
+              "english": "will wish",
+              "german": "werden wünschen",
+              "spanish": "desearán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "desideri",
+              "english": "wish",
+              "german": "wünsche",
+              "spanish": "desee"
+            },
+            "tu": {
+              "italian": "desideri",
+              "english": "wish",
+              "german": "wünschest",
+              "spanish": "desees"
+            },
+            "lui/lei": {
+              "italian": "desideri",
+              "english": "wish",
+              "german": "wünsche",
+              "spanish": "desee"
+            },
+            "noi": {
+              "italian": "desideriamo",
+              "english": "wish",
+              "german": "wünschen",
+              "spanish": "deseemos"
+            },
+            "voi": {
+              "italian": "desideriate",
+              "english": "wish",
+              "german": "wünschet",
+              "spanish": "deseéis"
+            },
+            "loro": {
+              "italian": "desiderino",
+              "english": "wish",
+              "german": "wünschen",
+              "spanish": "deseen"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "desiderassi",
+              "english": "wished",
+              "german": "wünschte",
+              "spanish": "deseara"
+            },
+            "tu": {
+              "italian": "desiderassi",
+              "english": "wished",
+              "german": "wünschtest",
+              "spanish": "desearas"
+            },
+            "lui/lei": {
+              "italian": "desiderasse",
+              "english": "wished",
+              "german": "wünschte",
+              "spanish": "deseara"
+            },
+            "noi": {
+              "italian": "desiderassimo",
+              "english": "wished",
+              "german": "wünschten",
+              "spanish": "deseáramos"
+            },
+            "voi": {
+              "italian": "desideraste",
+              "english": "wished",
+              "german": "wünschtet",
+              "spanish": "desearais"
+            },
+            "loro": {
+              "italian": "desiderassero",
+              "english": "wished",
+              "german": "wünschten",
+              "spanish": "desearan"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "desidererei",
+              "english": "would wish",
+              "german": "würde wünschen",
+              "spanish": "desearía"
+            },
+            "tu": {
+              "italian": "desidereresti",
+              "english": "would wish",
+              "german": "würdest wünschen",
+              "spanish": "desearías"
+            },
+            "lui/lei": {
+              "italian": "desidererebbe",
+              "english": "would wish",
+              "german": "würde wünschen",
+              "spanish": "desearía"
+            },
+            "noi": {
+              "italian": "desidereremmo",
+              "english": "would wish",
+              "german": "würden wünschen",
+              "spanish": "desearíamos"
+            },
+            "voi": {
+              "italian": "desiderereste",
+              "english": "would wish",
+              "german": "würdet wünschen",
+              "spanish": "desearíais"
+            },
+            "loro": {
+              "italian": "desidererebbero",
+              "english": "would wish",
+              "german": "würden wünschen",
+              "spanish": "desearían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "desidera",
+              "english": "wish!",
+              "german": "wünsche!",
+              "spanish": "¡desea!"
+            },
+            "lui/lei": {
+              "italian": "desideri",
+              "english": "wish!",
+              "german": "wünschen Sie!",
+              "spanish": "¡desee!"
+            },
+            "noi": {
+              "italian": "desideriamo",
+              "english": "let's wish!",
+              "german": "wünschen wir!",
+              "spanish": "¡deseemos!"
+            },
+            "voi": {
+              "italian": "desiderate",
+              "english": "wish!",
+              "german": "wünscht!",
+              "spanish": "¡desead!"
+            },
+            "loro": {
+              "italian": "desiderino",
+              "english": "wish!",
+              "german": "wünschen sie!",
+              "spanish": "¡deseen!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "desiderato",
+        "english": "wished",
+        "german": "gewünscht",
+        "spanish": "deseado"
+      },
+      "gerundio_presente": {
+        "italian": "desiderando",
+        "english": "wishing",
+        "german": "wünschend",
+        "spanish": "deseando"
+      }
+    },
+    {
+      "id": "reagire",
+      "infinitive": {
+        "italian": "reagire",
+        "english": "to react",
+        "german": "reagieren",
+        "spanish": "reaccionar"
+      },
+      "regularity": "irregular",
+      "irregularities": [
+        "using -isc-"
+      ],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "haben",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "reagisco",
+              "english": "react",
+              "german": "reagiere",
+              "spanish": "reacciono"
+            },
+            "tu": {
+              "italian": "reagisci",
+              "english": "react",
+              "german": "reagierst",
+              "spanish": "reaccionas"
+            },
+            "lui/lei": {
+              "italian": "reagisce",
+              "english": "reacts",
+              "german": "reagiert",
+              "spanish": "reacciona"
+            },
+            "noi": {
+              "italian": "reagiamo",
+              "english": "react",
+              "german": "reagieren",
+              "spanish": "reaccionamos"
+            },
+            "voi": {
+              "italian": "reagite",
+              "english": "react",
+              "german": "reagiert",
+              "spanish": "reaccionáis"
+            },
+            "loro": {
+              "italian": "reagiscono",
+              "english": "react",
+              "german": "reagieren",
+              "spanish": "reaccionan"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "reagivo",
+              "english": "used to react",
+              "german": "reagierte",
+              "spanish": "reaccionaba"
+            },
+            "tu": {
+              "italian": "reagivi",
+              "english": "used to react",
+              "german": "reagiertest",
+              "spanish": "reaccionabas"
+            },
+            "lui/lei": {
+              "italian": "reagiva",
+              "english": "used to react",
+              "german": "reagierte",
+              "spanish": "reaccionaba"
+            },
+            "noi": {
+              "italian": "reagivamo",
+              "english": "used to react",
+              "german": "reagierten",
+              "spanish": "reaccionábamos"
+            },
+            "voi": {
+              "italian": "reagivate",
+              "english": "used to react",
+              "german": "reagiertet",
+              "spanish": "reaccionabais"
+            },
+            "loro": {
+              "italian": "reagivano",
+              "english": "used to react",
+              "german": "reagierten",
+              "spanish": "reaccionaban"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "reagii",
+              "english": "reacted",
+              "german": "reagierte",
+              "spanish": "reaccioné"
+            },
+            "tu": {
+              "italian": "reagisti",
+              "english": "reacted",
+              "german": "reagiertest",
+              "spanish": "reaccionaste"
+            },
+            "lui/lei": {
+              "italian": "reagì",
+              "english": "reacted",
+              "german": "reagierte",
+              "spanish": "reaccionó"
+            },
+            "noi": {
+              "italian": "reagimmo",
+              "english": "reacted",
+              "german": "reagierten",
+              "spanish": "reaccionamos"
+            },
+            "voi": {
+              "italian": "reagiste",
+              "english": "reacted",
+              "german": "reagiertet",
+              "spanish": "reaccionasteis"
+            },
+            "loro": {
+              "italian": "reagirono",
+              "english": "reacted",
+              "german": "reagierten",
+              "spanish": "reaccionaron"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "reagirò",
+              "english": "will react",
+              "german": "werde reagieren",
+              "spanish": "reaccionaré"
+            },
+            "tu": {
+              "italian": "reagirai",
+              "english": "will react",
+              "german": "wirst reagieren",
+              "spanish": "reaccionarás"
+            },
+            "lui/lei": {
+              "italian": "reagirà",
+              "english": "will react",
+              "german": "wird reagieren",
+              "spanish": "reaccionará"
+            },
+            "noi": {
+              "italian": "reagiremo",
+              "english": "will react",
+              "german": "werden reagieren",
+              "spanish": "reaccionaremos"
+            },
+            "voi": {
+              "italian": "reagirete",
+              "english": "will react",
+              "german": "werdet reagieren",
+              "spanish": "reaccionaréis"
+            },
+            "loro": {
+              "italian": "reagiranno",
+              "english": "will react",
+              "german": "werden reagieren",
+              "spanish": "reaccionarán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "reagisca",
+              "english": "react",
+              "german": "reagiere",
+              "spanish": "reaccione"
+            },
+            "tu": {
+              "italian": "reagisca",
+              "english": "react",
+              "german": "reagierest",
+              "spanish": "reacciones"
+            },
+            "lui/lei": {
+              "italian": "reagisca",
+              "english": "react",
+              "german": "reagiere",
+              "spanish": "reaccione"
+            },
+            "noi": {
+              "italian": "reagiamo",
+              "english": "react",
+              "german": "reagieren",
+              "spanish": "reaccionemos"
+            },
+            "voi": {
+              "italian": "reagiate",
+              "english": "react",
+              "german": "reagieret",
+              "spanish": "reaccionéis"
+            },
+            "loro": {
+              "italian": "reagiscano",
+              "english": "react",
+              "german": "reagieren",
+              "spanish": "reaccionen"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "reagissi",
+              "english": "reacted",
+              "german": "reagierte",
+              "spanish": "reaccionara"
+            },
+            "tu": {
+              "italian": "reagissi",
+              "english": "reacted",
+              "german": "reagiertest",
+              "spanish": "reaccionaras"
+            },
+            "lui/lei": {
+              "italian": "reagisse",
+              "english": "reacted",
+              "german": "reagierte",
+              "spanish": "reaccionara"
+            },
+            "noi": {
+              "italian": "reagissimo",
+              "english": "reacted",
+              "german": "reagierten",
+              "spanish": "reaccionáramos"
+            },
+            "voi": {
+              "italian": "reagiste",
+              "english": "reacted",
+              "german": "reagiertet",
+              "spanish": "reaccionarais"
+            },
+            "loro": {
+              "italian": "reagissero",
+              "english": "reacted",
+              "german": "reagierten",
+              "spanish": "reaccionaran"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "reagirei",
+              "english": "would react",
+              "german": "würde reagieren",
+              "spanish": "reaccionaría"
+            },
+            "tu": {
+              "italian": "reagiresti",
+              "english": "would react",
+              "german": "würdest reagieren",
+              "spanish": "reaccionarías"
+            },
+            "lui/lei": {
+              "italian": "reagirebbe",
+              "english": "would react",
+              "german": "würde reagieren",
+              "spanish": "reaccionaría"
+            },
+            "noi": {
+              "italian": "reagiremmo",
+              "english": "would react",
+              "german": "würden reagieren",
+              "spanish": "reaccionaríamos"
+            },
+            "voi": {
+              "italian": "reagireste",
+              "english": "would react",
+              "german": "würdet reagieren",
+              "spanish": "reaccionaríais"
+            },
+            "loro": {
+              "italian": "reagirebbero",
+              "english": "would react",
+              "german": "würden reagieren",
+              "spanish": "reaccionarían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "reagisci",
+              "english": "react!",
+              "german": "reagiere!",
+              "spanish": "¡reacciona!"
+            },
+            "lui/lei": {
+              "italian": "reagisca",
+              "english": "react!",
+              "german": "reagieren Sie!",
+              "spanish": "¡reaccione!"
+            },
+            "noi": {
+              "italian": "reagiamo",
+              "english": "let's react!",
+              "german": "reagieren wir!",
+              "spanish": "¡reaccionemos!"
+            },
+            "voi": {
+              "italian": "reagite",
+              "english": "react!",
+              "german": "reagiert!",
+              "spanish": "¡reaccionad!"
+            },
+            "loro": {
+              "italian": "reagiscano",
+              "english": "react!",
+              "german": "reagieren sie!",
+              "spanish": "¡reaccionen!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "reagito",
+        "english": "reacted",
+        "german": "reagiert",
+        "spanish": "reaccionado"
+      },
+      "gerundio_presente": {
+        "italian": "reagendo",
+        "english": "reacting",
+        "german": "reagierend",
+        "spanish": "reaccionando"
+      }
+    },
+    {
+      "id": "sciare",
+      "infinitive": {
+        "italian": "sciare",
+        "english": "to ski",
+        "german": "ski fahren",
+        "spanish": "esquiar"
+      },
+      "regularity": "regular",
+      "irregularities": [],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "sein",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "scio",
+              "english": "ski",
+              "german": "fahre ski",
+              "spanish": "esquío"
+            },
+            "tu": {
+              "italian": "scii",
+              "english": "ski",
+              "german": "fährst ski",
+              "spanish": "esquías"
+            },
+            "lui/lei": {
+              "italian": "scia",
+              "english": "skis",
+              "german": "fährt ski",
+              "spanish": "esquía"
+            },
+            "noi": {
+              "italian": "sciamo",
+              "english": "ski",
+              "german": "fahren ski",
+              "spanish": "esquiamos"
+            },
+            "voi": {
+              "italian": "sciate",
+              "english": "ski",
+              "german": "fahrt ski",
+              "spanish": "esquiáis"
+            },
+            "loro": {
+              "italian": "sciano",
+              "english": "ski",
+              "german": "fahren ski",
+              "spanish": "esquían"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "sciavo",
+              "english": "used to ski",
+              "german": "fuhr ski",
+              "spanish": "esquiaba"
+            },
+            "tu": {
+              "italian": "sciavi",
+              "english": "used to ski",
+              "german": "fuhrst ski",
+              "spanish": "esquiabas"
+            },
+            "lui/lei": {
+              "italian": "sciava",
+              "english": "used to ski",
+              "german": "fuhr ski",
+              "spanish": "esquiaba"
+            },
+            "noi": {
+              "italian": "sciavamo",
+              "english": "used to ski",
+              "german": "fuhren ski",
+              "spanish": "esquiábamos"
+            },
+            "voi": {
+              "italian": "sciavate",
+              "english": "used to ski",
+              "german": "fuhrt ski",
+              "spanish": "esquiabais"
+            },
+            "loro": {
+              "italian": "sciavano",
+              "english": "used to ski",
+              "german": "fuhren ski",
+              "spanish": "esquiaban"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "sciai",
+              "english": "skied",
+              "german": "fuhr ski",
+              "spanish": "esquié"
+            },
+            "tu": {
+              "italian": "sciasti",
+              "english": "skied",
+              "german": "fuhrst ski",
+              "spanish": "esquiaste"
+            },
+            "lui/lei": {
+              "italian": "sciò",
+              "english": "skied",
+              "german": "fuhr ski",
+              "spanish": "esquió"
+            },
+            "noi": {
+              "italian": "sciammo",
+              "english": "skied",
+              "german": "fuhren ski",
+              "spanish": "esquiamos"
+            },
+            "voi": {
+              "italian": "sciaste",
+              "english": "skied",
+              "german": "fuhrt ski",
+              "spanish": "esquiasteis"
+            },
+            "loro": {
+              "italian": "sciarono",
+              "english": "skied",
+              "german": "fuhren ski",
+              "spanish": "esquiaron"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "scierò",
+              "english": "will ski",
+              "german": "werde ski fahren",
+              "spanish": "esquiaré"
+            },
+            "tu": {
+              "italian": "scierai",
+              "english": "will ski",
+              "german": "wirst ski fahren",
+              "spanish": "esquiarás"
+            },
+            "lui/lei": {
+              "italian": "scierà",
+              "english": "will ski",
+              "german": "wird ski fahren",
+              "spanish": "esquiará"
+            },
+            "noi": {
+              "italian": "scieremo",
+              "english": "will ski",
+              "german": "werden ski fahren",
+              "spanish": "esquiaremos"
+            },
+            "voi": {
+              "italian": "scierete",
+              "english": "will ski",
+              "german": "werdet ski fahren",
+              "spanish": "esquiaréis"
+            },
+            "loro": {
+              "italian": "scieranno",
+              "english": "will ski",
+              "german": "werden ski fahren",
+              "spanish": "esquiarán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "scii",
+              "english": "ski",
+              "german": "fahre ski",
+              "spanish": "esquíe"
+            },
+            "tu": {
+              "italian": "scii",
+              "english": "ski",
+              "german": "fahrest ski",
+              "spanish": "esquíes"
+            },
+            "lui/lei": {
+              "italian": "scii",
+              "english": "ski",
+              "german": "fahre ski",
+              "spanish": "esquíe"
+            },
+            "noi": {
+              "italian": "sciamo",
+              "english": "ski",
+              "german": "fahren ski",
+              "spanish": "esquiemos"
+            },
+            "voi": {
+              "italian": "sciate",
+              "english": "ski",
+              "german": "fahret ski",
+              "spanish": "esquiéis"
+            },
+            "loro": {
+              "italian": "sciino",
+              "english": "ski",
+              "german": "fahren ski",
+              "spanish": "esquíen"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "sciassi",
+              "english": "skied",
+              "german": "führe ski",
+              "spanish": "esquiara"
+            },
+            "tu": {
+              "italian": "sciassi",
+              "english": "skied",
+              "german": "führest ski",
+              "spanish": "esquiaras"
+            },
+            "lui/lei": {
+              "italian": "sciasse",
+              "english": "skied",
+              "german": "führe ski",
+              "spanish": "esquiara"
+            },
+            "noi": {
+              "italian": "sciassimo",
+              "english": "skied",
+              "german": "führen ski",
+              "spanish": "esquiáramos"
+            },
+            "voi": {
+              "italian": "sciaste",
+              "english": "skied",
+              "german": "führet ski",
+              "spanish": "esquiarais"
+            },
+            "loro": {
+              "italian": "sciassero",
+              "english": "skied",
+              "german": "führen ski",
+              "spanish": "esquiaran"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "scierei",
+              "english": "would ski",
+              "german": "würde ski fahren",
+              "spanish": "esquiaría"
+            },
+            "tu": {
+              "italian": "scieresti",
+              "english": "would ski",
+              "german": "würdest ski fahren",
+              "spanish": "esquiarías"
+            },
+            "lui/lei": {
+              "italian": "scierebbe",
+              "english": "would ski",
+              "german": "würde ski fahren",
+              "spanish": "esquiaría"
+            },
+            "noi": {
+              "italian": "scieremmo",
+              "english": "would ski",
+              "german": "würden ski fahren",
+              "spanish": "esquiaríamos"
+            },
+            "voi": {
+              "italian": "sciereste",
+              "english": "would ski",
+              "german": "würdet ski fahren",
+              "spanish": "esquiaríais"
+            },
+            "loro": {
+              "italian": "scierebbero",
+              "english": "would ski",
+              "german": "würden ski fahren",
+              "spanish": "esquiarían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "scia",
+              "english": "ski!",
+              "german": "fahr ski!",
+              "spanish": "¡esquía!"
+            },
+            "lui/lei": {
+              "italian": "scii",
+              "english": "ski!",
+              "german": "fahren Sie ski!",
+              "spanish": "¡esquíe!"
+            },
+            "noi": {
+              "italian": "sciamo",
+              "english": "let's ski!",
+              "german": "fahren wir ski!",
+              "spanish": "¡esquiemos!"
+            },
+            "voi": {
+              "italian": "sciate",
+              "english": "ski!",
+              "german": "fahrt ski!",
+              "spanish": "¡esquiad!"
+            },
+            "loro": {
+              "italian": "sciino",
+              "english": "ski!",
+              "german": "fahren sie ski!",
+              "spanish": "¡esquíen!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "sciato",
+        "english": "skied",
+        "german": "ski gefahren",
+        "spanish": "esquiado"
+      },
+      "gerundio_presente": {
+        "italian": "sciando",
+        "english": "skiing",
+        "german": "ski fahrend",
+        "spanish": "esquiando"
+      }
+    },
+    {
+      "id": "togliere",
+      "infinitive": {
+        "italian": "togliere",
+        "english": "to remove",
+        "german": "wegnehmen",
+        "spanish": "quitar"
+      },
+      "regularity": "irregular",
+      "irregularities": [
+        "stem change",
+        "past participle"
+      ],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "haben",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "tolgo",
+              "english": "remove",
+              "german": "nehme weg",
+              "spanish": "quito"
+            },
+            "tu": {
+              "italian": "togli",
+              "english": "remove",
+              "german": "nimmst weg",
+              "spanish": "quitas"
+            },
+            "lui/lei": {
+              "italian": "toglie",
+              "english": "removes",
+              "german": "nimmt weg",
+              "spanish": "quita"
+            },
+            "noi": {
+              "italian": "togliamo",
+              "english": "remove",
+              "german": "nehmen weg",
+              "spanish": "quitamos"
+            },
+            "voi": {
+              "italian": "togliete",
+              "english": "remove",
+              "german": "nehmt weg",
+              "spanish": "quitáis"
+            },
+            "loro": {
+              "italian": "tolgono",
+              "english": "remove",
+              "german": "nehmen weg",
+              "spanish": "quitan"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "toglievo",
+              "english": "used to remove",
+              "german": "nahm weg",
+              "spanish": "quitaba"
+            },
+            "tu": {
+              "italian": "toglievi",
+              "english": "used to remove",
+              "german": "nahmst weg",
+              "spanish": "quitabas"
+            },
+            "lui/lei": {
+              "italian": "toglieva",
+              "english": "used to remove",
+              "german": "nahm weg",
+              "spanish": "quitaba"
+            },
+            "noi": {
+              "italian": "toglievamo",
+              "english": "used to remove",
+              "german": "nahmen weg",
+              "spanish": "quitábamos"
+            },
+            "voi": {
+              "italian": "toglievate",
+              "english": "used to remove",
+              "german": "nahmt weg",
+              "spanish": "quitabais"
+            },
+            "loro": {
+              "italian": "toglievano",
+              "english": "used to remove",
+              "german": "nahmen weg",
+              "spanish": "quitaban"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "tolsi",
+              "english": "removed",
+              "german": "nahm weg",
+              "spanish": "quité"
+            },
+            "tu": {
+              "italian": "togliesti",
+              "english": "removed",
+              "german": "nahmst weg",
+              "spanish": "quitaste"
+            },
+            "lui/lei": {
+              "italian": "tolse",
+              "english": "removed",
+              "german": "nahm weg",
+              "spanish": "quitó"
+            },
+            "noi": {
+              "italian": "togliemmo",
+              "english": "removed",
+              "german": "nahmen weg",
+              "spanish": "quitamos"
+            },
+            "voi": {
+              "italian": "toglieste",
+              "english": "removed",
+              "german": "nahmt weg",
+              "spanish": "quitasteis"
+            },
+            "loro": {
+              "italian": "tolsero",
+              "english": "removed",
+              "german": "nahmen weg",
+              "spanish": "quitaron"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "toglierò",
+              "english": "will remove",
+              "german": "werde wegnehmen",
+              "spanish": "quitaré"
+            },
+            "tu": {
+              "italian": "toglierai",
+              "english": "will remove",
+              "german": "wirst wegnehmen",
+              "spanish": "quitarás"
+            },
+            "lui/lei": {
+              "italian": "toglierà",
+              "english": "will remove",
+              "german": "wird wegnehmen",
+              "spanish": "quitará"
+            },
+            "noi": {
+              "italian": "toglieremo",
+              "english": "will remove",
+              "german": "werden wegnehmen",
+              "spanish": "quitaremos"
+            },
+            "voi": {
+              "italian": "toglierete",
+              "english": "will remove",
+              "german": "werdet wegnehmen",
+              "spanish": "quitaréis"
+            },
+            "loro": {
+              "italian": "toglieranno",
+              "english": "will remove",
+              "german": "werden wegnehmen",
+              "spanish": "quitarán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "tolga",
+              "english": "remove",
+              "german": "nehme weg",
+              "spanish": "quite"
+            },
+            "tu": {
+              "italian": "tolga",
+              "english": "remove",
+              "german": "nehmest weg",
+              "spanish": "quites"
+            },
+            "lui/lei": {
+              "italian": "tolga",
+              "english": "remove",
+              "german": "nehme weg",
+              "spanish": "quite"
+            },
+            "noi": {
+              "italian": "togliamo",
+              "english": "remove",
+              "german": "nehmen weg",
+              "spanish": "quitemos"
+            },
+            "voi": {
+              "italian": "togliate",
+              "english": "remove",
+              "german": "nehmet weg",
+              "spanish": "quitéis"
+            },
+            "loro": {
+              "italian": "tolgano",
+              "english": "remove",
+              "german": "nehmen weg",
+              "spanish": "quiten"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "togliessi",
+              "english": "removed",
+              "german": "nähme weg",
+              "spanish": "quitara"
+            },
+            "tu": {
+              "italian": "togliessi",
+              "english": "removed",
+              "german": "nähmest weg",
+              "spanish": "quitaras"
+            },
+            "lui/lei": {
+              "italian": "togliesse",
+              "english": "removed",
+              "german": "nähme weg",
+              "spanish": "quitara"
+            },
+            "noi": {
+              "italian": "togliessimo",
+              "english": "removed",
+              "german": "nähmen weg",
+              "spanish": "quitáramos"
+            },
+            "voi": {
+              "italian": "toglieste",
+              "english": "removed",
+              "german": "nähmet weg",
+              "spanish": "quitarais"
+            },
+            "loro": {
+              "italian": "togliessero",
+              "english": "removed",
+              "german": "nähmen weg",
+              "spanish": "quitaran"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "toglierei",
+              "english": "would remove",
+              "german": "würde wegnehmen",
+              "spanish": "quitaría"
+            },
+            "tu": {
+              "italian": "toglieresti",
+              "english": "would remove",
+              "german": "würdest wegnehmen",
+              "spanish": "quitarías"
+            },
+            "lui/lei": {
+              "italian": "toglierebbe",
+              "english": "would remove",
+              "german": "würde wegnehmen",
+              "spanish": "quitaría"
+            },
+            "noi": {
+              "italian": "toglieremmo",
+              "english": "would remove",
+              "german": "würden wegnehmen",
+              "spanish": "quitaríamos"
+            },
+            "voi": {
+              "italian": "togliereste",
+              "english": "would remove",
+              "german": "würdet wegnehmen",
+              "spanish": "quitaríais"
+            },
+            "loro": {
+              "italian": "toglierebbero",
+              "english": "would remove",
+              "german": "würden wegnehmen",
+              "spanish": "quitarían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "togli",
+              "english": "remove!",
+              "german": "nimm weg!",
+              "spanish": "¡quita!"
+            },
+            "lui/lei": {
+              "italian": "tolga",
+              "english": "remove!",
+              "german": "nehmen Sie weg!",
+              "spanish": "¡quite!"
+            },
+            "noi": {
+              "italian": "togliamo",
+              "english": "let's remove!",
+              "german": "nehmen wir weg!",
+              "spanish": "¡quitemos!"
+            },
+            "voi": {
+              "italian": "togliete",
+              "english": "remove!",
+              "german": "nehmt weg!",
+              "spanish": "¡quitad!"
+            },
+            "loro": {
+              "italian": "tolgano",
+              "english": "remove!",
+              "german": "nehmen sie weg!",
+              "spanish": "¡quiten!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "tolto",
+        "english": "removed",
+        "german": "weggenommen",
+        "spanish": "quitado"
+      },
+      "gerundio_presente": {
+        "italian": "togliendo",
+        "english": "removing",
+        "german": "wegnehmend",
+        "spanish": "quitando"
+      }
+    },
+    {
+      "id": "offrire",
+      "infinitive": {
+        "italian": "offrire",
+        "english": "to offer",
+        "german": "anbieten",
+        "spanish": "ofrecer"
+      },
+      "regularity": "irregular",
+      "irregularities": [
+        "past participle"
+      ],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "haben",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "offro",
+              "english": "offer",
+              "german": "biete an",
+              "spanish": "ofrezco"
+            },
+            "tu": {
+              "italian": "offri",
+              "english": "offer",
+              "german": "bietest an",
+              "spanish": "ofreces"
+            },
+            "lui/lei": {
+              "italian": "offre",
+              "english": "offers",
+              "german": "bietet an",
+              "spanish": "ofrece"
+            },
+            "noi": {
+              "italian": "offriamo",
+              "english": "offer",
+              "german": "bieten an",
+              "spanish": "ofrecemos"
+            },
+            "voi": {
+              "italian": "offrite",
+              "english": "offer",
+              "german": "bietet an",
+              "spanish": "ofrecéis"
+            },
+            "loro": {
+              "italian": "offrono",
+              "english": "offer",
+              "german": "bieten an",
+              "spanish": "ofrecen"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "offrivo",
+              "english": "used to offer",
+              "german": "bot an",
+              "spanish": "ofrecía"
+            },
+            "tu": {
+              "italian": "offrivi",
+              "english": "used to offer",
+              "german": "botest an",
+              "spanish": "ofrecías"
+            },
+            "lui/lei": {
+              "italian": "offriva",
+              "english": "used to offer",
+              "german": "bot an",
+              "spanish": "ofrecía"
+            },
+            "noi": {
+              "italian": "offrivamo",
+              "english": "used to offer",
+              "german": "boten an",
+              "spanish": "ofrecíamos"
+            },
+            "voi": {
+              "italian": "offrivate",
+              "english": "used to offer",
+              "german": "botet an",
+              "spanish": "ofrecíais"
+            },
+            "loro": {
+              "italian": "offrivano",
+              "english": "used to offer",
+              "german": "boten an",
+              "spanish": "ofrecían"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "offrii",
+              "english": "offered",
+              "german": "bot an",
+              "spanish": "ofrecí"
+            },
+            "tu": {
+              "italian": "offristi",
+              "english": "offered",
+              "german": "botest an",
+              "spanish": "ofreciste"
+            },
+            "lui/lei": {
+              "italian": "offrì",
+              "english": "offered",
+              "german": "bot an",
+              "spanish": "ofreció"
+            },
+            "noi": {
+              "italian": "offrimmo",
+              "english": "offered",
+              "german": "boten an",
+              "spanish": "ofrecimos"
+            },
+            "voi": {
+              "italian": "offriste",
+              "english": "offered",
+              "german": "botet an",
+              "spanish": "ofrecisteis"
+            },
+            "loro": {
+              "italian": "offrirono",
+              "english": "offered",
+              "german": "boten an",
+              "spanish": "ofrecieron"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "offrirò",
+              "english": "will offer",
+              "german": "werde anbieten",
+              "spanish": "ofreceré"
+            },
+            "tu": {
+              "italian": "offrirai",
+              "english": "will offer",
+              "german": "wirst anbieten",
+              "spanish": "ofrecerás"
+            },
+            "lui/lei": {
+              "italian": "offrirà",
+              "english": "will offer",
+              "german": "wird anbieten",
+              "spanish": "ofrecerá"
+            },
+            "noi": {
+              "italian": "offriremo",
+              "english": "will offer",
+              "german": "werden anbieten",
+              "spanish": "ofreceremos"
+            },
+            "voi": {
+              "italian": "offrirete",
+              "english": "will offer",
+              "german": "werdet anbieten",
+              "spanish": "ofreceréis"
+            },
+            "loro": {
+              "italian": "offriranno",
+              "english": "will offer",
+              "german": "werden anbieten",
+              "spanish": "ofrecerán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "offra",
+              "english": "offer",
+              "german": "biete an",
+              "spanish": "ofrezca"
+            },
+            "tu": {
+              "italian": "offra",
+              "english": "offer",
+              "german": "bietest an",
+              "spanish": "ofrezcas"
+            },
+            "lui/lei": {
+              "italian": "offra",
+              "english": "offer",
+              "german": "biete an",
+              "spanish": "ofrezca"
+            },
+            "noi": {
+              "italian": "offriamo",
+              "english": "offer",
+              "german": "bieten an",
+              "spanish": "ofrezcamos"
+            },
+            "voi": {
+              "italian": "offriate",
+              "english": "offer",
+              "german": "bietet an",
+              "spanish": "ofrezcáis"
+            },
+            "loro": {
+              "italian": "offrano",
+              "english": "offer",
+              "german": "bieten an",
+              "spanish": "ofrezcan"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "offrissi",
+              "english": "offered",
+              "german": "böte an",
+              "spanish": "ofreciera"
+            },
+            "tu": {
+              "italian": "offrissi",
+              "english": "offered",
+              "german": "bötest an",
+              "spanish": "ofrecieras"
+            },
+            "lui/lei": {
+              "italian": "offrisse",
+              "english": "offered",
+              "german": "böte an",
+              "spanish": "ofreciera"
+            },
+            "noi": {
+              "italian": "offrissimo",
+              "english": "offered",
+              "german": "böten an",
+              "spanish": "ofreciéramos"
+            },
+            "voi": {
+              "italian": "offriste",
+              "english": "offered",
+              "german": "bötet an",
+              "spanish": "ofrecierais"
+            },
+            "loro": {
+              "italian": "offrissero",
+              "english": "offered",
+              "german": "böten an",
+              "spanish": "ofrecieran"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "offrirei",
+              "english": "would offer",
+              "german": "würde anbieten",
+              "spanish": "ofrecería"
+            },
+            "tu": {
+              "italian": "offriresti",
+              "english": "would offer",
+              "german": "würdest anbieten",
+              "spanish": "ofrecerías"
+            },
+            "lui/lei": {
+              "italian": "offrirebbe",
+              "english": "would offer",
+              "german": "würde anbieten",
+              "spanish": "ofrecería"
+            },
+            "noi": {
+              "italian": "offriremmo",
+              "english": "would offer",
+              "german": "würden anbieten",
+              "spanish": "ofreceríamos"
+            },
+            "voi": {
+              "italian": "offrireste",
+              "english": "would offer",
+              "german": "würdet anbieten",
+              "spanish": "ofreceríais"
+            },
+            "loro": {
+              "italian": "offrirebbero",
+              "english": "would offer",
+              "german": "würden anbieten",
+              "spanish": "ofrecerían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "offri",
+              "english": "offer!",
+              "german": "biete an!",
+              "spanish": "¡ofrece!"
+            },
+            "lui/lei": {
+              "italian": "offra",
+              "english": "offer!",
+              "german": "bieten Sie an!",
+              "spanish": "¡ofrezca!"
+            },
+            "noi": {
+              "italian": "offriamo",
+              "english": "let's offer!",
+              "german": "bieten wir an!",
+              "spanish": "¡ofrezcamos!"
+            },
+            "voi": {
+              "italian": "offrite",
+              "english": "offer!",
+              "german": "bietet an!",
+              "spanish": "¡ofreced!"
+            },
+            "loro": {
+              "italian": "offrano",
+              "english": "offer!",
+              "german": "bieten sie an!",
+              "spanish": "¡ofrezcan!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "offerto",
+        "english": "offered",
+        "german": "angeboten",
+        "spanish": "ofrecido"
+      },
+      "gerundio_presente": {
+        "italian": "offrendo",
+        "english": "offering",
+        "german": "anbietend",
+        "spanish": "ofreciendo"
+      }
+    },
+    {
+      "id": "spegnere",
+      "infinitive": {
+        "italian": "spegnere",
+        "english": "to turn off",
+        "german": "ausschalten",
+        "spanish": "apagar"
+      },
+      "regularity": "irregular",
+      "irregularities": [
+        "stem change",
+        "past participle"
+      ],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "haben",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "spengo",
+              "english": "turn off",
+              "german": "schalte aus",
+              "spanish": "apago"
+            },
+            "tu": {
+              "italian": "spegni",
+              "english": "turn off",
+              "german": "schaltest aus",
+              "spanish": "apagas"
+            },
+            "lui/lei": {
+              "italian": "spegne",
+              "english": "turns off",
+              "german": "schaltet aus",
+              "spanish": "apaga"
+            },
+            "noi": {
+              "italian": "spegniamo",
+              "english": "turn off",
+              "german": "schalten aus",
+              "spanish": "apagamos"
+            },
+            "voi": {
+              "italian": "spegnete",
+              "english": "turn off",
+              "german": "schaltet aus",
+              "spanish": "apagáis"
+            },
+            "loro": {
+              "italian": "spengono",
+              "english": "turn off",
+              "german": "schalten aus",
+              "spanish": "apagan"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "spegnevo",
+              "english": "used to turn off",
+              "german": "schaltete aus",
+              "spanish": "apagaba"
+            },
+            "tu": {
+              "italian": "spegnevi",
+              "english": "used to turn off",
+              "german": "schaltetest aus",
+              "spanish": "apagabas"
+            },
+            "lui/lei": {
+              "italian": "spegneva",
+              "english": "used to turn off",
+              "german": "schaltete aus",
+              "spanish": "apagaba"
+            },
+            "noi": {
+              "italian": "spegnevamo",
+              "english": "used to turn off",
+              "german": "schalteten aus",
+              "spanish": "apagábamos"
+            },
+            "voi": {
+              "italian": "spegnevate",
+              "english": "used to turn off",
+              "german": "schaltetet aus",
+              "spanish": "apagabais"
+            },
+            "loro": {
+              "italian": "spegnevano",
+              "english": "used to turn off",
+              "german": "schalteten aus",
+              "spanish": "apagaban"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "spensi",
+              "english": "turned off",
+              "german": "schaltete aus",
+              "spanish": "apagué"
+            },
+            "tu": {
+              "italian": "spegnesti",
+              "english": "turned off",
+              "german": "schaltetest aus",
+              "spanish": "apagaste"
+            },
+            "lui/lei": {
+              "italian": "spense",
+              "english": "turned off",
+              "german": "schaltete aus",
+              "spanish": "apagó"
+            },
+            "noi": {
+              "italian": "spegnemmo",
+              "english": "turned off",
+              "german": "schalteten aus",
+              "spanish": "apagamos"
+            },
+            "voi": {
+              "italian": "spegneste",
+              "english": "turned off",
+              "german": "schaltetet aus",
+              "spanish": "apagasteis"
+            },
+            "loro": {
+              "italian": "spensero",
+              "english": "turned off",
+              "german": "schalteten aus",
+              "spanish": "apagaron"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "spegnerò",
+              "english": "will turn off",
+              "german": "werde ausschalten",
+              "spanish": "apagaré"
+            },
+            "tu": {
+              "italian": "spegnerai",
+              "english": "will turn off",
+              "german": "wirst ausschalten",
+              "spanish": "apagarás"
+            },
+            "lui/lei": {
+              "italian": "spegnerà",
+              "english": "will turn off",
+              "german": "wird ausschalten",
+              "spanish": "apagará"
+            },
+            "noi": {
+              "italian": "spegneremo",
+              "english": "will turn off",
+              "german": "werden ausschalten",
+              "spanish": "apagaremos"
+            },
+            "voi": {
+              "italian": "spegnerete",
+              "english": "will turn off",
+              "german": "werdet ausschalten",
+              "spanish": "apagaréis"
+            },
+            "loro": {
+              "italian": "spegneranno",
+              "english": "will turn off",
+              "german": "werden ausschalten",
+              "spanish": "apagarán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "spenga",
+              "english": "turn off",
+              "german": "schalte aus",
+              "spanish": "apague"
+            },
+            "tu": {
+              "italian": "spenga",
+              "english": "turn off",
+              "german": "schaltest aus",
+              "spanish": "apagues"
+            },
+            "lui/lei": {
+              "italian": "spenga",
+              "english": "turn off",
+              "german": "schalte aus",
+              "spanish": "apague"
+            },
+            "noi": {
+              "italian": "spegniamo",
+              "english": "turn off",
+              "german": "schalten aus",
+              "spanish": "apaguemos"
+            },
+            "voi": {
+              "italian": "spegniate",
+              "english": "turn off",
+              "german": "schaltet aus",
+              "spanish": "apaguéis"
+            },
+            "loro": {
+              "italian": "spengano",
+              "english": "turn off",
+              "german": "schalten aus",
+              "spanish": "apaguen"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "spegnessi",
+              "english": "turned off",
+              "german": "schaltete aus",
+              "spanish": "apagara"
+            },
+            "tu": {
+              "italian": "spegnessi",
+              "english": "turned off",
+              "german": "schaltetest aus",
+              "spanish": "apagaras"
+            },
+            "lui/lei": {
+              "italian": "spegnesse",
+              "english": "turned off",
+              "german": "schaltete aus",
+              "spanish": "apagara"
+            },
+            "noi": {
+              "italian": "spegnessimo",
+              "english": "turned off",
+              "german": "schalteten aus",
+              "spanish": "apagáramos"
+            },
+            "voi": {
+              "italian": "spegneste",
+              "english": "turned off",
+              "german": "schaltetet aus",
+              "spanish": "apagarais"
+            },
+            "loro": {
+              "italian": "spegnessero",
+              "english": "turned off",
+              "german": "schalteten aus",
+              "spanish": "apagaran"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "spegnerei",
+              "english": "would turn off",
+              "german": "würde ausschalten",
+              "spanish": "apagaría"
+            },
+            "tu": {
+              "italian": "spegneresti",
+              "english": "would turn off",
+              "german": "würdest ausschalten",
+              "spanish": "apagarías"
+            },
+            "lui/lei": {
+              "italian": "spegnerebbe",
+              "english": "would turn off",
+              "german": "würde ausschalten",
+              "spanish": "apagaría"
+            },
+            "noi": {
+              "italian": "spegneremmo",
+              "english": "would turn off",
+              "german": "würden ausschalten",
+              "spanish": "apagaríamos"
+            },
+            "voi": {
+              "italian": "spegnereste",
+              "english": "would turn off",
+              "german": "würdet ausschalten",
+              "spanish": "apagaríais"
+            },
+            "loro": {
+              "italian": "spegnerebbero",
+              "english": "would turn off",
+              "german": "würden ausschalten",
+              "spanish": "apagarían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "spegni",
+              "english": "turn off!",
+              "german": "schalte aus!",
+              "spanish": "¡apaga!"
+            },
+            "lui/lei": {
+              "italian": "spenga",
+              "english": "turn off!",
+              "german": "schalten Sie aus!",
+              "spanish": "¡apague!"
+            },
+            "noi": {
+              "italian": "spegniamo",
+              "english": "let's turn off!",
+              "german": "schalten wir aus!",
+              "spanish": "¡apaguemos!"
+            },
+            "voi": {
+              "italian": "spegnete",
+              "english": "turn off!",
+              "german": "schaltet aus!",
+              "spanish": "¡apagad!"
+            },
+            "loro": {
+              "italian": "spengano",
+              "english": "turn off!",
+              "german": "schalten sie aus!",
+              "spanish": "¡apaguen!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "spento",
+        "english": "turned off",
+        "german": "ausgeschaltet",
+        "spanish": "apagado"
+      },
+      "gerundio_presente": {
+        "italian": "spegnendo",
+        "english": "turning off",
+        "german": "ausschaltend",
+        "spanish": "apagando"
+      }
+    },
+    {
+      "id": "descrivere",
+      "infinitive": {
+        "italian": "descrivere",
+        "english": "to describe",
+        "german": "beschreiben",
+        "spanish": "describir"
+      },
+      "regularity": "irregular",
+      "irregularities": [
+        "past participle"
+      ],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "haben",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "descrivo",
+              "english": "describe",
+              "german": "beschreibe",
+              "spanish": "describo"
+            },
+            "tu": {
+              "italian": "descrivi",
+              "english": "describe",
+              "german": "beschreibst",
+              "spanish": "describes"
+            },
+            "lui/lei": {
+              "italian": "descrive",
+              "english": "describes",
+              "german": "beschreibt",
+              "spanish": "describe"
+            },
+            "noi": {
+              "italian": "descriviamo",
+              "english": "describe",
+              "german": "beschreiben",
+              "spanish": "describimos"
+            },
+            "voi": {
+              "italian": "descrivete",
+              "english": "describe",
+              "german": "beschreibt",
+              "spanish": "describís"
+            },
+            "loro": {
+              "italian": "descrivono",
+              "english": "describe",
+              "german": "beschreiben",
+              "spanish": "describen"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "descrivevo",
+              "english": "used to describe",
+              "german": "beschrieb",
+              "spanish": "describía"
+            },
+            "tu": {
+              "italian": "descrivevi",
+              "english": "used to describe",
+              "german": "beschriebst",
+              "spanish": "describías"
+            },
+            "lui/lei": {
+              "italian": "descriveva",
+              "english": "used to describe",
+              "german": "beschrieb",
+              "spanish": "describía"
+            },
+            "noi": {
+              "italian": "descrivevamo",
+              "english": "used to describe",
+              "german": "beschrieben",
+              "spanish": "describíamos"
+            },
+            "voi": {
+              "italian": "descrivevate",
+              "english": "used to describe",
+              "german": "beschriebt",
+              "spanish": "describíais"
+            },
+            "loro": {
+              "italian": "descrivevano",
+              "english": "used to describe",
+              "german": "beschrieben",
+              "spanish": "describían"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "descrissi",
+              "english": "described",
+              "german": "beschrieb",
+              "spanish": "describí"
+            },
+            "tu": {
+              "italian": "descrivesti",
+              "english": "described",
+              "german": "beschriebst",
+              "spanish": "describiste"
+            },
+            "lui/lei": {
+              "italian": "descrisse",
+              "english": "described",
+              "german": "beschrieb",
+              "spanish": "describió"
+            },
+            "noi": {
+              "italian": "descrivemmo",
+              "english": "described",
+              "german": "beschrieben",
+              "spanish": "describimos"
+            },
+            "voi": {
+              "italian": "descriveste",
+              "english": "described",
+              "german": "beschriebt",
+              "spanish": "describisteis"
+            },
+            "loro": {
+              "italian": "descrissero",
+              "english": "described",
+              "german": "beschrieben",
+              "spanish": "describieron"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "descriverò",
+              "english": "will describe",
+              "german": "werde beschreiben",
+              "spanish": "describiré"
+            },
+            "tu": {
+              "italian": "descriverai",
+              "english": "will describe",
+              "german": "wirst beschreiben",
+              "spanish": "describirás"
+            },
+            "lui/lei": {
+              "italian": "descriverà",
+              "english": "will describe",
+              "german": "wird beschreiben",
+              "spanish": "describirá"
+            },
+            "noi": {
+              "italian": "descriveremo",
+              "english": "will describe",
+              "german": "werden beschreiben",
+              "spanish": "describiremos"
+            },
+            "voi": {
+              "italian": "descriverete",
+              "english": "will describe",
+              "german": "werdet beschreiben",
+              "spanish": "describiréis"
+            },
+            "loro": {
+              "italian": "descriveranno",
+              "english": "will describe",
+              "german": "werden beschreiben",
+              "spanish": "describirán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "descriva",
+              "english": "describe",
+              "german": "beschreibe",
+              "spanish": "describa"
+            },
+            "tu": {
+              "italian": "descriva",
+              "english": "describe",
+              "german": "beschreibest",
+              "spanish": "describas"
+            },
+            "lui/lei": {
+              "italian": "descriva",
+              "english": "describe",
+              "german": "beschreibe",
+              "spanish": "describa"
+            },
+            "noi": {
+              "italian": "descriviamo",
+              "english": "describe",
+              "german": "beschreiben",
+              "spanish": "describamos"
+            },
+            "voi": {
+              "italian": "descriviate",
+              "english": "describe",
+              "german": "beschreibet",
+              "spanish": "describáis"
+            },
+            "loro": {
+              "italian": "descrivano",
+              "english": "describe",
+              "german": "beschreiben",
+              "spanish": "describan"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "descrivessi",
+              "english": "described",
+              "german": "beschriebe",
+              "spanish": "describiera"
+            },
+            "tu": {
+              "italian": "descrivessi",
+              "english": "described",
+              "german": "beschriebest",
+              "spanish": "describieras"
+            },
+            "lui/lei": {
+              "italian": "descrivesse",
+              "english": "described",
+              "german": "beschriebe",
+              "spanish": "describiera"
+            },
+            "noi": {
+              "italian": "descrivessimo",
+              "english": "described",
+              "german": "beschrieben",
+              "spanish": "describiéramos"
+            },
+            "voi": {
+              "italian": "descriveste",
+              "english": "described",
+              "german": "beschriebet",
+              "spanish": "describierais"
+            },
+            "loro": {
+              "italian": "descrivessero",
+              "english": "described",
+              "german": "beschrieben",
+              "spanish": "describieran"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "descriverei",
+              "english": "would describe",
+              "german": "würde beschreiben",
+              "spanish": "describiría"
+            },
+            "tu": {
+              "italian": "descriveresti",
+              "english": "would describe",
+              "german": "würdest beschreiben",
+              "spanish": "describirías"
+            },
+            "lui/lei": {
+              "italian": "descriverebbe",
+              "english": "would describe",
+              "german": "würde beschreiben",
+              "spanish": "describiría"
+            },
+            "noi": {
+              "italian": "descriveremmo",
+              "english": "would describe",
+              "german": "würden beschreiben",
+              "spanish": "describiríamos"
+            },
+            "voi": {
+              "italian": "descrivereste",
+              "english": "would describe",
+              "german": "würdet beschreiben",
+              "spanish": "describiríais"
+            },
+            "loro": {
+              "italian": "descriverebbero",
+              "english": "would describe",
+              "german": "würden beschreiben",
+              "spanish": "describirían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "descrivi",
+              "english": "describe!",
+              "german": "beschreibe!",
+              "spanish": "¡describe!"
+            },
+            "lui/lei": {
+              "italian": "descriva",
+              "english": "describe!",
+              "german": "beschreiben Sie!",
+              "spanish": "¡describa!"
+            },
+            "noi": {
+              "italian": "descriviamo",
+              "english": "let's describe!",
+              "german": "beschreiben wir!",
+              "spanish": "¡describamos!"
+            },
+            "voi": {
+              "italian": "descrivete",
+              "english": "describe!",
+              "german": "beschreibt!",
+              "spanish": "¡describid!"
+            },
+            "loro": {
+              "italian": "descrivano",
+              "english": "describe!",
+              "german": "beschreiben sie!",
+              "spanish": "¡describan!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "descritto",
+        "english": "described",
+        "german": "beschrieben",
+        "spanish": "descrito"
+      },
+      "gerundio_presente": {
+        "italian": "descrivendo",
+        "english": "describing",
+        "german": "beschreibend",
+        "spanish": "describiendo"
+      }
+    },
+    {
+      "id": "spostare",
+      "infinitive": {
+        "italian": "spostare",
+        "english": "to move",
+        "german": "verschieben",
+        "spanish": "mover"
+      },
+      "regularity": "regular",
+      "irregularities": [],
+      "auxiliaries": [
+        "avere"
+      ],
+      "german_auxiliary": "haben",
+      "conjugations": {
+        "indicativo": {
+          "presente": {
+            "io": {
+              "italian": "sposto",
+              "english": "move",
+              "german": "verschiebe",
+              "spanish": "muevo"
+            },
+            "tu": {
+              "italian": "sposti",
+              "english": "move",
+              "german": "verschiebst",
+              "spanish": "mueves"
+            },
+            "lui/lei": {
+              "italian": "sposta",
+              "english": "moves",
+              "german": "verschiebt",
+              "spanish": "mueve"
+            },
+            "noi": {
+              "italian": "spostiamo",
+              "english": "move",
+              "german": "verschieben",
+              "spanish": "movemos"
+            },
+            "voi": {
+              "italian": "spostate",
+              "english": "move",
+              "german": "verschiebt",
+              "spanish": "movéis"
+            },
+            "loro": {
+              "italian": "spostano",
+              "english": "move",
+              "german": "verschieben",
+              "spanish": "mueven"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "spostavo",
+              "english": "used to move",
+              "german": "verschob",
+              "spanish": "movía"
+            },
+            "tu": {
+              "italian": "spostavi",
+              "english": "used to move",
+              "german": "verschobst",
+              "spanish": "movías"
+            },
+            "lui/lei": {
+              "italian": "spostava",
+              "english": "used to move",
+              "german": "verschob",
+              "spanish": "movía"
+            },
+            "noi": {
+              "italian": "spostavamo",
+              "english": "used to move",
+              "german": "verschoben",
+              "spanish": "movíamos"
+            },
+            "voi": {
+              "italian": "spostavate",
+              "english": "used to move",
+              "german": "verschobt",
+              "spanish": "movíais"
+            },
+            "loro": {
+              "italian": "spostavano",
+              "english": "used to move",
+              "german": "verschoben",
+              "spanish": "movían"
+            }
+          },
+          "passato_remoto": {
+            "io": {
+              "italian": "spostai",
+              "english": "moved",
+              "german": "verschob",
+              "spanish": "moví"
+            },
+            "tu": {
+              "italian": "spostasti",
+              "english": "moved",
+              "german": "verschobst",
+              "spanish": "moviste"
+            },
+            "lui/lei": {
+              "italian": "spostò",
+              "english": "moved",
+              "german": "verschob",
+              "spanish": "movió"
+            },
+            "noi": {
+              "italian": "spostammo",
+              "english": "moved",
+              "german": "verschoben",
+              "spanish": "movimos"
+            },
+            "voi": {
+              "italian": "spostaste",
+              "english": "moved",
+              "german": "verschobt",
+              "spanish": "movisteis"
+            },
+            "loro": {
+              "italian": "spostarono",
+              "english": "moved",
+              "german": "verschoben",
+              "spanish": "movieron"
+            }
+          },
+          "futuro_semplice": {
+            "io": {
+              "italian": "sposterò",
+              "english": "will move",
+              "german": "werde verschieben",
+              "spanish": "moveré"
+            },
+            "tu": {
+              "italian": "sposterai",
+              "english": "will move",
+              "german": "wirst verschieben",
+              "spanish": "moverás"
+            },
+            "lui/lei": {
+              "italian": "sposterà",
+              "english": "will move",
+              "german": "wird verschieben",
+              "spanish": "moverá"
+            },
+            "noi": {
+              "italian": "sposteremo",
+              "english": "will move",
+              "german": "werden verschieben",
+              "spanish": "moveremos"
+            },
+            "voi": {
+              "italian": "sposterete",
+              "english": "will move",
+              "german": "werdet verschieben",
+              "spanish": "moveréis"
+            },
+            "loro": {
+              "italian": "sposteranno",
+              "english": "will move",
+              "german": "werden verschieben",
+              "spanish": "moverán"
+            }
+          }
+        },
+        "congiuntivo": {
+          "presente": {
+            "io": {
+              "italian": "sposti",
+              "english": "move",
+              "german": "verschiebe",
+              "spanish": "mueva"
+            },
+            "tu": {
+              "italian": "sposti",
+              "english": "move",
+              "german": "verschiebest",
+              "spanish": "muevas"
+            },
+            "lui/lei": {
+              "italian": "sposti",
+              "english": "move",
+              "german": "verschiebe",
+              "spanish": "mueva"
+            },
+            "noi": {
+              "italian": "spostiamo",
+              "english": "move",
+              "german": "verschieben",
+              "spanish": "movamos"
+            },
+            "voi": {
+              "italian": "spostiate",
+              "english": "move",
+              "german": "verschiebet",
+              "spanish": "mováis"
+            },
+            "loro": {
+              "italian": "spostino",
+              "english": "move",
+              "german": "verschieben",
+              "spanish": "muevan"
+            }
+          },
+          "imperfetto": {
+            "io": {
+              "italian": "spostassi",
+              "english": "moved",
+              "german": "verschöbe",
+              "spanish": "moviera"
+            },
+            "tu": {
+              "italian": "spostassi",
+              "english": "moved",
+              "german": "verschöbest",
+              "spanish": "movieras"
+            },
+            "lui/lei": {
+              "italian": "spostasse",
+              "english": "moved",
+              "german": "verschöbe",
+              "spanish": "moviera"
+            },
+            "noi": {
+              "italian": "spostassimo",
+              "english": "moved",
+              "german": "verschöben",
+              "spanish": "moviéramos"
+            },
+            "voi": {
+              "italian": "spostaste",
+              "english": "moved",
+              "german": "verschöbet",
+              "spanish": "movierais"
+            },
+            "loro": {
+              "italian": "spostassero",
+              "english": "moved",
+              "german": "verschöben",
+              "spanish": "movieran"
+            }
+          }
+        },
+        "condizionale": {
+          "presente": {
+            "io": {
+              "italian": "sposterei",
+              "english": "would move",
+              "german": "würde verschieben",
+              "spanish": "movería"
+            },
+            "tu": {
+              "italian": "sposteresti",
+              "english": "would move",
+              "german": "würdest verschieben",
+              "spanish": "moverías"
+            },
+            "lui/lei": {
+              "italian": "sposterebbe",
+              "english": "would move",
+              "german": "würde verschieben",
+              "spanish": "movería"
+            },
+            "noi": {
+              "italian": "sposteremmo",
+              "english": "would move",
+              "german": "würden verschieben",
+              "spanish": "moveríamos"
+            },
+            "voi": {
+              "italian": "spostereste",
+              "english": "would move",
+              "german": "würdet verschieben",
+              "spanish": "moveríais"
+            },
+            "loro": {
+              "italian": "sposterebbero",
+              "english": "would move",
+              "german": "würden verschieben",
+              "spanish": "moverían"
+            }
+          }
+        },
+        "imperativo": {
+          "positivo": {
+            "io": null,
+            "tu": {
+              "italian": "sposta",
+              "english": "move!",
+              "german": "verschiebe!",
+              "spanish": "¡mueve!"
+            },
+            "lui/lei": {
+              "italian": "sposti",
+              "english": "move!",
+              "german": "verschieben Sie!",
+              "spanish": "¡mueva!"
+            },
+            "noi": {
+              "italian": "spostiamo",
+              "english": "let's move!",
+              "german": "verschieben wir!",
+              "spanish": "¡movamos!"
+            },
+            "voi": {
+              "italian": "spostate",
+              "english": "move!",
+              "german": "verschiebt!",
+              "spanish": "¡moved!"
+            },
+            "loro": {
+              "italian": "spostino",
+              "english": "move!",
+              "german": "verschieben sie!",
+              "spanish": "¡muevan!"
+            }
+          }
+        }
+      },
+      "participio_passato": {
+        "italian": "spostato",
+        "english": "moved",
+        "german": "verschoben",
+        "spanish": "movido"
+      },
+      "gerundio_presente": {
+        "italian": "spostando",
+        "english": "moving",
+        "german": "verschiebend",
+        "spanish": "moviendo"
       }
     }
   ]
